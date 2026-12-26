@@ -67,10 +67,9 @@ with st.sidebar:
     )
     st.divider()
     st.caption("Powered by Gemini Vision + Streamlit")
-    st.markdown("** Created by Pranta Dasgupta**")
     st.link_button(
-        "Connect on LinkedIn ↗",
-        "https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME",
+        "Created by Pranta Dasgupta LinkedIn ↗",
+        "https://www.linkedin.com/in/prantadasgupta/",
         use_container_width=True,)
 st.markdown(
     """
