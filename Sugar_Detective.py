@@ -68,6 +68,11 @@ with st.sidebar:
     st.divider()
     st.caption("Powered by Gemini Vision + Streamlit")
     st.caption("Created by Pranta Dasgupta")
+    st.markdown("**Pranta Dasgupta**")
+    st.link_button(
+        "Connect on LinkedIn ↗",
+        "https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME",
+        use_container_width=True,
 st.markdown(
     """
     <div class="hero-box">
