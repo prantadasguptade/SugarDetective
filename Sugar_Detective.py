@@ -67,6 +67,7 @@ with st.sidebar:
     )
     st.divider()
     st.caption("Powered by Gemini Vision + Streamlit")
+    st.caption("Created by Pranta Dasgupta")
 st.markdown(
     """
     <div class="hero-box">
